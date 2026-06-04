@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Order Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            width: 300px;
+            margin: auto;
+            padding: 20px;
+            background-color:  rgb(46, 42, 34);
+           
+        }
+        h1 {
+            text-align: center;
+            color: #b29d6e;
+        }
+        table {
+            width: 100%;
+            margin-bottom: 10px;
+           
+            
+        }
+        th, td {
+            color:  #e5decf;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+           
+            color:  #e5decf;
+        }
+        .total-row td {
+            font-weight: bold;
+        }
+        input[type="text"], textarea {
+            width: calc(100% - 22px);
+            margin-bottom: 10px;
+            padding: 10px;
+        }
+        input[type="submit"] {
+            width: 80px;
+            padding: 10px;
+            background-color:#b29d6e;
+            color:  rgb(46, 42, 34);
+           
+        }
+        input[type="reset"] {
+            width: 80px;
+            padding: 10px;
+            background-color:#b29d6e;
+            color:  rgb(46, 42, 34);
+           
+        }
+        .back-button {
+            display: block;
+            width:60px;
+            padding: 10px;
+            background-color: #b29d6e;
+            color:rgb(46, 42, 34);
+            text-transform: uppercase;
+            text-align: center;
+            margin-top: 20px;
+          
+        }
+    </style>
+</head>
+<body>
+    <h1>Thank you for choosing our restaurant</h1>
+    <table border="2">
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Price (jd)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Cupcake</td>
+                <td>4.5 jd</td>
+            </tr>
+            <tr>
+                <td>CheeseCake</td>
+                <td>2 jd</td>
+            </tr>
+            <tr>
+                <td>Orange Juice</td>
+                <td>5 jd</td>
+            </tr>
+            <tr>
+                <td>Kebab</td>
+                <td>7 jd</td>
+            </tr>
+            <tr>
+                <td>Taco</td>
+                <td>12 jd</td>
+            </tr>
+            <tr class="total-row">
+                <td>Total:</td>
+                <td>20.5 jd</td>
+            </tr>
+        </tbody>
+    </table>
+    <form>
+        <input type="text" placeholder="Enter your name" required/>
+        <input type="text" placeholder="Enter your number" pattern="\(\d{3})+\d{3}-\d{4}" required/>
+        <textarea rows="5" cols="100" placeholder="Type the order details you want"></textarea>
+        <input type="submit" value="Submit">
+        <input type="reset" value="reset">
+    </form>
+    <a href="page3.html" class="back-button">Back</a>
+</body>
+</html>
